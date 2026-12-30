@@ -1,0 +1,6 @@
+{
+  "name": "Parobé Kombat",
+  "description": "Jogo de luta estilo Street Fighter onde você cria lutadores engraçados com fotos da galeria e batalha com golpes meme em arenas brasileiras.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
